@@ -1,0 +1,39 @@
+Kunimi
+Copyright 2026 kizaki-R / Kizaki Works (https://github.com/kizaki-R)
+
+Kunimi is free software in the sense of price, not open source. It is licensed
+under the Kunimi Freeware License; see LICENSE.
+
+Third-Party Notices and Attribution
+===================================
+
+Kunimi includes about 240 third-party Rust crates. They are listed, with their
+licence texts, in licenses/THIRD-PARTY.txt. Crates offered under a choice of
+licences that includes Apache-2.0 are used under Apache-2.0
+(licenses/Apache-2.0.txt).
+
+Items that need a specific mention:
+
+- egui / eframe / epaint (MIT OR Apache-2.0), the user interface toolkit.
+  The released executable embeds the egui default fonts from
+  epaint_default_fonts:
+    * Ubuntu Light - Ubuntu Font Licence 1.0 (licenses/Ubuntu-Font-License-1.0.txt)
+    * Hack - MIT / Bitstream Vera license (licenses/Hack.txt)
+    * Noto Emoji - SIL Open Font License 1.1 (licenses/NotoEmoji-OFL-1.1.txt)
+    * emoji-icon-font - MIT (licenses/emoji-icon-font-MIT.txt)
+- windows / windows-core (MIT OR Apache-2.0), Microsoft's Rust bindings for
+  the Windows API. Kunimi decodes video and audio with Media Foundation and
+  plays sound with WASAPI, which are part of Windows and are not distributed
+  with Kunimi.
+- option-ext (MPL-2.0), used unmodified through the dirs crate. Its source
+  code is available at https://crates.io/crates/option-ext.
+- ICU4X crates (Unicode-3.0), used by the url crate, which egui-winit uses
+  to open links.
+
+Microsoft JhengHei and Consolas are read from the Windows font folder at run
+time. They are not included in or distributed with Kunimi.
+
+Trademark Notice:
+Kunimi is an independent project and is not affiliated with or endorsed by any
+CCTV, NVR or camera manufacturer. All product names and trademarks belong to
+their respective owners.

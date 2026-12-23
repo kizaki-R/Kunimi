@@ -1,0 +1,9 @@
+# 安裝檔放在 GitHub Release，不進版控
+*.exe
+*.zip
+*.pcap
+*.pcapng
+*.etl
+*.log
+.env
+.ai-memory.toml

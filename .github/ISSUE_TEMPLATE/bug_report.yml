@@ -1,0 +1,40 @@
+name: 問題回報
+description: 程式出錯、當機，或結果和預期不同
+body:
+  - type: markdown
+    attributes:
+      value: |
+        請**不要**貼上設備的 IP、序號、帳號、密碼或抓包檔。
+  - type: textarea
+    id: what
+    attributes:
+      label: 發生了什麼事
+      description: 你做了什麼、預期看到什麼、實際看到什麼
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重現步驟
+      placeholder: |
+        1. 開啟 …
+        2. 按 …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Kunimi 版本
+      description: 在「設定」視窗最下方
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本
+      placeholder: Windows 11 24H2
+  - type: textarea
+    id: media
+    attributes:
+      label: 影片檔資訊（跟播放有關時）
+      description: 上方檔案資訊列顯示的編碼、解析度與聲音格式，或錄影主機的機型與韌體版本
