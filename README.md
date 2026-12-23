@@ -1,33 +1,99 @@
-# Kunimi
+<p align="center">
+  <img src="docs/images/banner-zh-TW.jpg" alt="Kunimi：在 Windows 電腦上看監視器即時畫面與錄影回放的免費軟體" width="100%">
+</p>
 
-Windows 監控影像檢視器。用序號或位址連上錄影主機，就能看即時畫面和之前的錄影，不需要瀏覽器外掛。
+[![最新版本](https://img.shields.io/github/v/release/kizaki-R/Kunimi?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=7f63e0)](https://github.com/kizaki-R/Kunimi/releases/latest)
+[![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%2F%2011-5531b4)](#下載)
+[![免費使用](https://img.shields.io/badge/%E5%85%8D%E8%B2%BB-%E5%80%8B%E4%BA%BA%E8%88%87%E5%85%AC%E5%8F%B8-e0425f)](LICENSE)
 
-*English: Kunimi is a free CCTV viewer for Windows. It connects to a recorder by serial number or IP address for live view and playback, and also plays local recordings. The interface is in Traditional Chinese.*
+# Kunimi：Windows 監視器檢視軟體
 
-## 下載
+**繁體中文** · [English](README.en.md)
 
-到 [最新版本](https://github.com/kizaki-R/Kunimi/releases/latest) 下載 `Kunimi-Setup` 開頭的安裝檔，執行後照著畫面做。
+Kunimi 是免費的 Windows 監視器檢視軟體。用序號或 IP 位址連上監控主機（NVR／DVR 這類錄影主機），就能在電腦上看即時畫面、回放錄影、截圖和錄影，**不需要 IE，也不用裝瀏覽器外掛**。
 
-需要 64 位元的 Windows 10 或 11。只裝到你自己的帳號，不需要系統管理員權限。
+**[下載最新版](https://github.com/kizaki-R/Kunimi/releases/latest)** · [功能](#功能) · [相容性](#相容性) · [常見問題](#常見問題)
 
-安裝檔沒有數位簽章，Windows 可能顯示「已保護您的電腦」。請確認檔案是從這裡下載的，再按「其他資訊」→「仍要執行」。
+> [!IMPORTANT]
+> 目前只在一台錄影主機上用序號連線完整測過，其他廠牌、機型和韌體不保證能連。下載前請先看[相容性](#相容性)。
+
+## 介面
+
+![即時監看：九格監視器畫面同時顯示，右側是頻道清單](docs/images/live.png)
+
+![錄影回放：四格同步回放，下方是一整天的時間軸](docs/images/replay.png)
+
+截圖是真的程式介面，監視器畫面換成了插畫。
 
 ## 功能
 
-- 同時看 1 到 16 格即時畫面，可以加入多台主機，斷線會自動重連
+**即時監看**
+
+- 同時看 1、2、4、9、12 或 16 格監視器畫面
+- 可以加入多台主機一起看，斷線會自動重連
 - 點頻道清單直接切換，雙擊放大一格，滾輪局部放大
+
+**錄影回放**
+
 - 依日期回放主機上的錄影，最多 4 格同步
-- 截圖、錄影，或從錄影裡擷取一段存成 MP4
+- 在一整天的時間軸上直接跳到想看的時間
+- 選好起點和終點，把那一段存成 MP4
+
+**截圖、錄影與影片檔**
+
+- 即時畫面可以截圖，也可以錄成 MP4，每 15 分鐘自動分檔
 - 開啟電腦裡的影片檔，可以調整倍速、倒轉和逐格看
 
-第一次開啟時，嚮導會一步步帶你加入錄影主機。請先準備主機的序號或位址，以及登入主機的帳號密碼。按 F1 可以看快速鍵。
+## 下載
+
+1. 到[最新版本](https://github.com/kizaki-R/Kunimi/releases/latest)下載 `Kunimi-Setup` 開頭的安裝檔。
+2. 執行後照著畫面做。只裝到你自己的帳號，不需要系統管理員權限。
+3. 第一次開啟時，嚮導會一步步帶你加入錄影主機。請先準備主機的序號或位址，以及登入主機的帳號密碼。
+
+需要 64 位元的 Windows 10 或 11。
+
+安裝檔沒有數位簽章，Windows 可能顯示「已保護您的電腦」。請確認檔案是從這裡下載的，再按「其他資訊」→「仍要執行」。
+
+## 相容性
+
+| 項目 | 狀況 |
+|---|---|
+| 錄影主機 | 只在一台主機上用序號連線完整測過，其他機型和韌體不保證能連 |
+| 連線方式 | 主機序號（P2P）或 IP 位址 |
+| ONVIF、RTSP | 不支援，也不能直接連單支攝影機 |
+| 影像格式 | H.264、H.265 |
+| 介面語言 | 繁體中文 |
+
+你的主機能連或不能連，都歡迎到 [Issues](https://github.com/kizaki-R/Kunimi/issues) 告訴我廠牌和型號。
+
+## 常見問題
+
+### 監視器怎麼用電腦看？
+
+安裝 Kunimi，在嚮導輸入主機的序號或 IP 位址，再用主機的帳號密碼登入。主機要在[相容](#相容性)範圍內才連得上。
+
+### 需要 IE 瀏覽器或 ActiveX 外掛嗎？
+
+不需要。Kunimi 是獨立的 Windows 程式，不靠瀏覽器。
+
+### 不在店裡或家裡，也能看嗎？
+
+用序號連線就可以，不必設定路由器的連接埠。連線會經過原廠的伺服器，請看[隱私與安全](#隱私與安全)。
+
+### 監視器畫面是黑的，或提示缺少 H.265？
+
+主機送出 H.265 時，Windows 需要「HEVC 視訊延伸模組」，請到 Microsoft Store 安裝，可能要付費。安裝程式會檢查並提醒。
+
+### 截圖和錄影存在哪裡？
 
 截圖預設存在「文件\Kunimi\Screenshot」，錄影與片段存在「文件\Kunimi\ScreenRecorder」，可以在設定裡更改。
 
-## 使用前請知道
+### 有快速鍵嗎？
 
-- 目前只在一台錄影主機上用序號連線完整測過，其他機型和韌體不保證能連。
-- 主機送出 H.265 時，Windows 需要「HEVC 視訊延伸模組」，請到 Microsoft Store 安裝，可能要付費。安裝程式會檢查並提醒。
+有，在程式裡按 F1 就會列出來。
+
+## 隱私與安全
+
 - 用序號連線時，會向原廠的伺服器送出設備序號與你的網路位址，用來找到設備。無法直接連上時，登入與影像資料會由原廠的伺服器轉送。
 - 連線的加密方式由設備決定。部分舊韌體會用明文傳送密碼，請不要和其他服務用同一組密碼；在不信任的網路請使用 VPN。
 - 選擇記住的密碼存在 Windows 認證管理員。
@@ -37,7 +103,7 @@ Windows 監控影像檢視器。用序號或位址連上錄影主機，就能看
 
 ## 回報問題
 
-請到 [Issues](https://github.com/kizaki-R/Kunimi/issues)。**不要貼上設備的 IP、序號、帳號、密碼或監控畫面。** 安全問題請依 [SECURITY.md](SECURITY.md) 私下回報。
+請到 [Issues](https://github.com/kizaki-R/Kunimi/issues)。**不要貼上設備的 IP、序號、帳號、密碼或監控畫面。** 安全問題請依 [SECURITY.md](SECURITY.md) 私下回報。每一版改了什麼，請看[變更紀錄](CHANGELOG.md)。
 
 ## 授權
 
