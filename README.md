@@ -6,7 +6,7 @@ Windows 監控影像檢視器。用序號或位址連上錄影主機，就能看
 
 ## 下載
 
-安裝檔會放在 [Releases](https://github.com/kizaki-R/Kunimi/releases)。1.0.0 正在做最後確認，還沒有開放下載。
+到 [最新版本](https://github.com/kizaki-R/Kunimi/releases/latest) 下載 `Kunimi-Setup` 開頭的安裝檔，執行後照著畫面做。
 
 需要 64 位元的 Windows 10 或 11。只裝到你自己的帳號，不需要系統管理員權限。
 
