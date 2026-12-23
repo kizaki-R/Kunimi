@@ -12,7 +12,7 @@
 
 Kunimi is a free desktop CCTV viewer for Windows. It connects to a security camera recorder (NVR or DVR) by serial number or IP address, so you can watch live video, play back recordings, take snapshots and save clips. **No Internet Explorer and no browser plug-in needed.**
 
-**[Download the latest version](https://github.com/kizaki-R/Kunimi/releases/latest)** · [Features](#features) · [Compatibility](#compatibility) · [FAQ](#faq)
+**[Download the latest version](https://github.com/kizaki-R/Kunimi/releases/latest)** · [Features](#features) · [Compatibility](#compatibility) · [FAQ](#faq) · [Disclaimer](#disclaimer)
 
 > [!IMPORTANT]
 > Kunimi has been fully tested with one recorder only, connected by serial number. Other brands, models and firmware may not work. The interface is in Traditional Chinese only. See [Compatibility](#compatibility) before you download.
@@ -91,7 +91,15 @@ If the recorder sends H.265, Windows needs the HEVC Video Extensions from the Mi
 - Passwords you choose to remember are kept in Windows Credential Manager.
 - Snapshots and recordings are not encrypted.
 - Kunimi has no telemetry.
-- Only use it with equipment you own or are allowed to manage.
+
+## Disclaimer
+
+- **Connect only to equipment that you own or are authorised to manage.** Watching or recording people without permission may be illegal, and the user is responsible for it.
+- Camera pictures may contain other people's personal data. Follow your local laws on notice, storage, use and deletion.
+- Kunimi is unofficial and independent. It is not affiliated with, licensed or endorsed by any recorder or camera manufacturer. Trademarks belong to their owners.
+- It may stop connecting after a firmware update or a change to the manufacturer's servers. Check the terms of your equipment and of the manufacturer's services before you use it.
+- Do not rely on Kunimi as your only security or recording system. Video and recordings can stop when the connection drops, the program fails or the disk is full. Back up the original files from the recorder for anything important.
+- The software is provided "as is", without warranty of any kind. To the extent permitted by law, the author is not liable for damage arising from its use. The full terms are in [LICENSE](LICENSE).
 
 ## Reporting problems
 
@@ -100,5 +108,3 @@ Use [Issues](https://github.com/kizaki-R/Kunimi/issues). **Do not post the IP ad
 ## License
 
 Kunimi is freeware, not open source. People and companies may use it for free and share the unmodified installer. You may not sell it, or change it and pass it on. See [LICENSE](LICENSE), and [NOTICE](NOTICE) for third-party components.
-
-Kunimi is an independent project, not affiliated with or endorsed by any recorder or camera manufacturer.
