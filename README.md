@@ -2,6 +2,10 @@
   <img src="docs/images/banner-zh-TW.jpg" alt="Kunimi：在 Windows 電腦上看監視器即時畫面與錄影回放的免費軟體" width="100%">
 </p>
 
+https://github.com/user-attachments/assets/b8eaefc7-2739-4554-aa28-36693103aba8
+
+<p align="center"><a href="https://www.youtube.com/watch?v=mh-WUSG9kgw">在 YouTube 看 1080p 版</a></p>
+
 [![最新版本](https://img.shields.io/github/v/release/kizaki-R/Kunimi?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=7f63e0)](https://github.com/kizaki-R/Kunimi/releases/latest)
 [![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%2F%2011-5531b4)](#下載)
 [![免費使用](https://img.shields.io/badge/%E5%85%8D%E8%B2%BB-%E5%80%8B%E4%BA%BA%E8%88%87%E5%85%AC%E5%8F%B8-e0425f)](LICENSE)

@@ -2,6 +2,10 @@
   <img src="docs/images/banner-en.jpg" alt="Kunimi: a free CCTV viewer for Windows with live view and playback" width="100%">
 </p>
 
+https://github.com/user-attachments/assets/b8eaefc7-2739-4554-aa28-36693103aba8
+
+<p align="center">On-screen text is in Chinese. <a href="https://www.youtube.com/watch?v=mh-WUSG9kgw">Watch in 1080p with English subtitles on YouTube</a>.</p>
+
 [![Latest release](https://img.shields.io/github/v/release/kizaki-R/Kunimi?label=release&color=7f63e0)](https://github.com/kizaki-R/Kunimi/releases/latest)
 [![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%2F%2011-5531b4)](#download)
 [![Freeware](https://img.shields.io/badge/license-freeware-e0425f)](LICENSE)
